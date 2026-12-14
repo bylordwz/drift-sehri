@@ -1,21 +1,30 @@
-MIT License
+KULLANIM LİSANSI • TÜM HAKLARI SAKLIDIR
+© 2026 bylordwz
 
-Copyright (c) 2026 bylordwz
+Bu lisans, yalnızca bu projede bylordwz'nin hak sahibi olduğu özgün
+yazılım ve içerikler için geçerlidir.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Resmî olarak yayımlanan sürümü kendi cihazlarınıza indirip kurabilir,
+çalıştırabilir ve yayınlarınızda kullanabilirsiniz. Başkalarına resmî
+indirme bağlantısını gönderebilirsiniz. Bu kullanım için gereken teknik
+kopyalar izin kapsamındadır.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Hak sahibinin önceden verilmiş yazılı izni olmadan özgün kodu veya
+içeriği bu izin dışında çoğaltamaz, değiştiremez, başka bir projeye
+dahil edemez, türev çalışma oluşturamaz, yeniden yayımlayamaz,
+dağıtamaz, satamaz veya alt lisans veremezsiniz.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Üçüncü taraf yazılımları, görselleri, müzikleri ve diğer bileşenleri
+kendi hak sahiplerinin koşullarına tabidir. Önceden geçerli bir
+lisansla verilmiş haklar, kanunun emredici hükümleri ve GitHub'ın
+hizmet koşullarındaki platform içi görüntüleme ve çatallama izinleri
+saklıdır. Bu bildirim daha önce verilmiş izinleri geri almaz.
+
+İzin talepleri için GitHub'da @bylordwz hesabını kullanabilirsiniz.
+
+ÖNCEKİ SÜRÜMLER
+Bu bildirimden önce MIT lisansıyla sunulan kod, ilgili MIT izinleriyle
+kullanılabilir. Yukarıdaki kısıtlamalar yalnızca bu tarihten sonra yeni
+şartlarla sunulan özgün katkılar için geçerlidir.
+
+Önceki MIT metni LICENSE-MIT-previous.txt dosyasında korunur.
